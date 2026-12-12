@@ -4,7 +4,7 @@
 // ==/UserScript==
 (() => {
 // Single place to change the script version (used in the edit summary).
-const SCRIPT_VERSION = 'v0.0.1';
+const SCRIPT_VERSION = 'v1.0.0';
 
 // Which menu the link is added to.
 //   'p-cactions' = the "More" menu (as in RecordingCover.js)
@@ -13,7 +13,7 @@ const PORTLET_ID = 'p-cactions';
 
 mw.loader.using(['mediawiki.util', 'mediawiki.api', 'mediawiki.Title']).then(() => {
     $(document).ready(() => {
-        const link = mw.util.addPortletLink(PORTLET_ID, '#', 'Needs Infobox Remover');
+        const link = mw.util.addPortletLink(PORTLET_ID, '#', 'Remove "Needs-Infobox"');
         if (!link) return;
         $(link).on('click', e => {
             e.preventDefault();
