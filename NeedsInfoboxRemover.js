@@ -13,7 +13,7 @@ const PORTLET_ID = 'p-cactions';
 
 mw.loader.using(['mediawiki.util', 'mediawiki.api', 'mediawiki.Title']).then(() => {
     $(document).ready(() => {
-        const link = mw.util.addPortletLink(PORTLET_ID, '#', 'Needs Infobox Remover');
+        const link = mw.util.addPortletLink(PORTLET_ID, '#', 'Remove "Needs-Infobox"');
         if (!link) return;
         $(link).on('click', e => {
             e.preventDefault();
